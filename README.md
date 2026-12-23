@@ -1,6 +1,6 @@
 How to use Updated Atlas File
 
-1. Download Atlas.Lua file to installationdir\game\data\lua\autoconfig\custom
+1. Download Atlas.Lua file to installationdir\game\data\lua\autoconf\custom
 2. Open your Seat, Programming Board, or any other LUA controller
 3. Add a new library -> onStart
 4. Paste the following code into it:
